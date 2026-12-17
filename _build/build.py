@@ -189,7 +189,7 @@ def head(title, desc, path, og_title=None, jsonld=None, robots=None, canonical=T
   <a class="skip" href="#main">Skip to content</a>
 '''
 
-NAV_LINKS = [("/#services", "Services"), ("/services/ai-employees/", "AI Employees"), ("/#pricing", "Pricing"), ("/#work", "Work"), ("/about.html", "About"), ("/#contact", "Contact")]
+NAV_LINKS = [("/#services", "Services"), ("/services/ai-employees/", "AI Employees"), ("/#pricing", "Pricing"), ("/about.html", "About"), ("/#contact", "Contact")]
 
 def nav(active_slug=None):
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if (active_slug == "ai-employees" and h.endswith("ai-employees/")) or (active_slug == "about" and h == "/about.html") else ""}>{t}</a></li>' for h, t in NAV_LINKS)
@@ -238,7 +238,6 @@ def footer():
         <li><a href="{book("footer")}">Book a call</a></li>
         <li><a href="/about.html">About</a></li>
         <li><a href="/ai-agency-johannesburg/">AI agency, Johannesburg</a></li>
-        <li><a href="/#work">Work</a></li>
         <li><a href="/#contact">Contact</a></li>
         <li><a href="{wa("Hi Billy, I saw the AI AutoTech website and would like to chat about AI for my business.")}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="/privacy.html">Privacy</a></li>
@@ -470,7 +469,7 @@ def home():
         <li><b>AI AutoTech (Pty) Ltd</b><span>AI automation from Benoni, South Africa</span></li>
         <li><b>Billy Faber</b><span>Founder and Managing Director</span></li>
         <li><b><a href="tel:+27646863803">+27 64 686 3803</a></b><span>WhatsApp and phone</span></li>
-        <li><a class="trust-card" href="/#work"><b>Live work</b><span>EASTC Holdings sites on .co.za</span></a></li>
+        <li><a class="trust-card" href="/#services"><b>Our services</b><span>AI agents and business automation</span></a></li>
       </ul>
     </div>
   </section>
@@ -541,21 +540,6 @@ def home():
           <div class="why glass"><h3>Done for you</h3><p>We build, deploy and manage the whole system so you can keep running your business.</p></div>
           <div class="why glass"><h3>Scale without hiring</h3><p>Add AI employees as you grow, with no recruitment, HR admin or long contracts.</p></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="work" aria-labelledby="work-title">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="eyebrow">Recent work</p>
-        <h2 class="section-title" id="work-title">Live sites we shipped</h2>
-        <p class="section-sub">Public .co.za properties for EASTC Holdings, live on HTTPS and built for the CEO to open and review.</p>
-      </div>
-      <div class="work-grid">
-        <div class="work glass reveal"><h3>EASTC Holdings</h3><p>Hub plus Technical School, Artisanal College and Varsity (NATED N3–N6).</p><a href="https://eastech.co.za/" target="_blank" rel="noopener">eastech.co.za ↗</a></div>
-        <div class="work glass reveal"><h3>EASTC Foundation NPC</h3><p>Scholarships, programmes and the campus story for the foundation.</p><a href="https://eastechfoundation.co.za/" target="_blank" rel="noopener">eastechfoundation.co.za ↗</a></div>
-        <div class="work glass reveal"><h3>EASTECH Institute</h3><p>Higher-education site: programmes, admissions, quality and research.</p><a href="https://eastech-institute.co.za/" target="_blank" rel="noopener">eastech-institute.co.za ↗</a></div>
       </div>
     </div>
   </section>
@@ -937,7 +921,7 @@ def founder_page():
           <p class="lead">Billy Faber leads AI AutoTech, a South African company that builds AI receptionists, WhatsApp automation and CRM systems. His work focuses on helping teams answer enquiries faster, follow up with leads and book appointments.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="{book("founder_profile")}">Book a conversation {ic("arrow")}</a>
-            <a class="btn btn-ghost" href="/#work">See AI AutoTech's work</a>
+            <a class="btn btn-ghost" href="/#services">Explore AI AutoTech services</a>
             <a class="btn btn-ghost" href="{linkedin}">LinkedIn profile</a>
           </div>
         </div>
@@ -946,7 +930,7 @@ def founder_page():
         </figure>
       </div>
     </section>
-    <section class="section" aria-label="Founder biography and selected work">
+    <section class="section" aria-label="Founder biography and services">
       <div class="wrap two">
         <article class="box glass">
           <h2>How he works</h2>
@@ -954,9 +938,9 @@ def founder_page():
           <p>He also leads product strategy and workflow design for AI AutoTech OS, which brings AI assistants, lead capture, booking, and reporting into one platform.</p>
         </article>
         <article class="box glass">
-          <h2>Selected work</h2>
-          <p>AI AutoTech's published education projects include websites for EASTC Holdings, EASTC Foundation NPC and EASTECH Institute. These sites help visitors find programmes, admissions information and scholarship opportunities.</p>
-          <a class="book-link" href="/#work">Explore the published projects {ic("arrow")}</a>
+          <h2>AI AutoTech services</h2>
+          <p>AI AutoTech builds AI receptionists, WhatsApp automation, CRM systems, websites and dashboards. Explore the services to find a workflow that fits your business.</p>
+          <a class="book-link" href="/#services">Explore our services {ic("arrow")}</a>
         </article>
       </div>
     </section>
@@ -1220,7 +1204,7 @@ def guide_page():
         <li><b>AI AutoTech (Pty) Ltd</b><span>Benoni, Gauteng</span></li>
         <li><b>Billy Faber</b><span>Founder and Managing Director</span></li>
         <li><b><a href="tel:+27646863803">+27 64 686 3803</a></b><span>WhatsApp and phone</span></li>
-        <li><a class="trust-card" href="/#work"><b>Live work</b><span>EASTC Holdings sites</span></a></li>
+        <li><a class="trust-card" href="/#services"><b>Our services</b><span>AI agents and business automation</span></a></li>
       </ul>
     </div>
   </section>
@@ -1278,7 +1262,7 @@ def johannesburg_page():
         <li><b>Based in Benoni</b><span>Service area includes Johannesburg</span></li>
         <li><b>Billy Faber</b><span>Founder and Managing Director</span></li>
         <li><b><a href="tel:+27646863803">+27 64 686 3803</a></b><span>WhatsApp and phone</span></li>
-        <li><a class="trust-card" href="/#work"><b>Live work</b><span>EASTC Holdings sites on .co.za</span></a></li>
+        <li><a class="trust-card" href="/#services"><b>Our services</b><span>AI agents and business automation</span></a></li>
       </ul>
     </div>
   </section>
